@@ -1,1 +1,2 @@
 Jonah Stillwell
+stillwej@oregonstate.edu
